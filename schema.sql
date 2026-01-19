@@ -1,0 +1,21 @@
+CREATE DATABASE IF NOT EXISTS milena;
+USE milena;
+
+CREATE TABLE IF NOT EXISTS user_forms (
+    id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+
+    full_name VARCHAR(100) NOT NULL,
+    email VARCHAR(120) NOT NULL UNIQUE,
+    phone VARCHAR(20) NOT NULL,
+
+    address VARCHAR(200) NOT NULL,
+    city VARCHAR(80) NOT NULL,
+    state VARCHAR(80) NOT NULL,
+    country VARCHAR(80) NOT NULL,
+    postal_code VARCHAR(15) NOT NULL,
+
+    date_of_birth DATE NOT NULL,
+    gender VARCHAR(20) NOT NULL,
+
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
